@@ -1,0 +1,26 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.vscode/
+.continue/
+
+# Model weights and runtime data (download separately)
+*.gguf
+*.safetensors
+*.bin
+models/
+.ollama/
+
+# Temporary files and operating-system artifacts
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
